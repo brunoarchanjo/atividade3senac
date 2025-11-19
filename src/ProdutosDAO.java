@@ -25,9 +25,9 @@ public class ProdutosDAO {
 
             prep.execute();
             prep.close();
-
+//Valida se funcionou
             JOptionPane.showMessageDialog(null, "Produto cadastrado com sucesso!");
-
+//Valida se dá erro
         } catch (Exception erro) {
             JOptionPane.showMessageDialog(null, "Erro ao cadastrar produto: " + erro.getMessage());
         }
